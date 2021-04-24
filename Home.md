@@ -12,7 +12,7 @@ Traps
 - [x] Spike
 - [ ] Boulder
 - [ ] Mummy
-- [ ] Arrow, fix them affecting whole groups
+- [x] Arrow
 - [ ] Fire
 - [ ] Poison
 - [ ] Piston-Walls
@@ -25,7 +25,7 @@ Traps
 
 Other features:
 - [ ] Damage types, resistances
-- [ ] Manually triggering traps
+- [x] Manually triggering traps
 - [ ] Multiple waves
 - [ ] Multiple levels
 - [ ] Spooking
@@ -34,5 +34,5 @@ Other features:
 - [ ] snappable placing for traps
 - [ ] main menu
 - [ ] buy menu
-- [ ] camera pan
+- [x] camera pan
 - [ ] some kind hint for the next wave, maybe the enemies stand outside waiting
