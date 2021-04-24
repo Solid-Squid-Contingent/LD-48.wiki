@@ -22,3 +22,12 @@ Traps
 - [ ] Riddles/levers/etc.
 - [ ] Pit
 - [ ] Crocodile pit
+
+Other features:
+- [ ] Damage types, resistances
+- [ ] Manually triggering traps
+- [ ] Multiple waves
+- [ ] Multiple levels
+- [ ] Spooking
+- [ ] PR
+- [ ] Upgrading your treasure chamber or something
