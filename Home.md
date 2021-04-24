@@ -9,10 +9,10 @@ Enemies
 - [ ] Egyptian Gods?
 
 Traps
-- [ ] Spike
+- [x] Spike
 - [ ] Boulder
 - [ ] Mummy
-- [ ] Arrow
+- [ ] Arrow, fix them affecting whole groups
 - [ ] Fire
 - [ ] Poison
 - [ ] Piston-Walls
@@ -31,3 +31,8 @@ Other features:
 - [ ] Spooking
 - [ ] PR
 - [ ] Upgrading your treasure chamber or something
+- [ ] snappable placing for traps
+- [ ] main menu
+- [ ] buy menu
+- [ ] camera pan
+- [ ] some kind hint for the next wave, maybe the enemies stand outside waiting
