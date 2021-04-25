@@ -15,7 +15,7 @@ Traps
 - [ ] Chest as bait
 - [ ] Riddles/levers/etc.
 - [ ] Pit
-- [ ] Crocodile pit
+- [x] Crocodile pit
 
 Other features:
 - [x] Damage types, resistances
