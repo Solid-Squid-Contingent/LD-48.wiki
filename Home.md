@@ -1,7 +1,7 @@
 Enemies
 - [ ] Tourist
-- [ ] Demolition 
-- [ ] Tomb Raider
+- [x] Demolition 
+- [x] Tomb Raider
 - [ ] Sprinter
 - [ ] Cyborg
 - [ ] Birdpeople
@@ -26,13 +26,14 @@ Traps
 Other features:
 - [ ] Damage types, resistances
 - [x] Manually triggering traps
-- [ ] Multiple waves
+- [x] Multiple waves
 - [ ] Multiple levels
-- [ ] Spooking
+- [x] Spooking
+- [ ] Bravery-stuff
 - [ ] PR
 - [ ] Upgrading your treasure chamber or something
 - [ ] snappable placing for traps
 - [ ] main menu
 - [ ] buy menu
 - [x] camera pan
-- [ ] some kind hint for the next wave, maybe the enemies stand outside waiting
+- [x] some kind hint for the next wave, maybe the enemies stand outside waiting
