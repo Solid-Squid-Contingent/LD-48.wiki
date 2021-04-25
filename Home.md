@@ -24,7 +24,7 @@ Other features:
 - [x] Multiple levels
 - [x] Spooking
 - [x] Bravery-stuff
-- [ ] snappable placing for traps
+- [x] snappable placing for traps
 - [ ] main menu
 - [x] buy menu
 - [x] camera pan
