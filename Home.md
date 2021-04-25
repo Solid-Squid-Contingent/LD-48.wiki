@@ -24,7 +24,7 @@ Traps
 - [ ] Crocodile pit
 
 Other features:
-- [ ] Damage types, resistances
+- [x] Damage types, resistances
 - [x] Manually triggering traps
 - [x] Multiple waves
 - [ ] Multiple levels
