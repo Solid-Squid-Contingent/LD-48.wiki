@@ -27,13 +27,13 @@ Other features:
 - [x] Damage types, resistances
 - [x] Manually triggering traps
 - [x] Multiple waves
-- [ ] Multiple levels
+- [x] Multiple levels
 - [x] Spooking
 - [x] Bravery-stuff
 - [ ] PR
 - [ ] Upgrading your treasure chamber or something
 - [ ] snappable placing for traps
 - [ ] main menu
-- [ ] buy menu
+- [x] buy menu
 - [x] camera pan
 - [x] some kind hint for the next wave, maybe the enemies stand outside waiting
