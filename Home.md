@@ -37,3 +37,5 @@ Other features:
 - [x] buy menu
 - [x] camera pan
 - [x] some kind hint for the next wave, maybe the enemies stand outside waiting
+- [ ] tutorial
+- [ ] polish
