@@ -10,7 +10,7 @@ Traps
 - [x] Spike
 - [ ] Boulder
 - [x] Arrow
-- [ ] Fire
+- [x] Fire
 - [x] Slowing
 - [ ] Chest as bait
 - [ ] Riddles/levers/etc.
