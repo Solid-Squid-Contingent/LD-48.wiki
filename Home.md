@@ -29,7 +29,7 @@ Other features:
 - [x] Multiple waves
 - [ ] Multiple levels
 - [x] Spooking
-- [ ] Bravery-stuff
+- [x] Bravery-stuff
 - [ ] PR
 - [ ] Upgrading your treasure chamber or something
 - [ ] snappable placing for traps
