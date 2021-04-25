@@ -5,19 +5,13 @@ Enemies
 - [ ] Sprinter
 - [ ] Cyborg
 - [ ] Birdpeople
-- [ ] Animals?
-- [ ] Egyptian Gods?
 
 Traps
 - [x] Spike
 - [ ] Boulder
-- [ ] Mummy
 - [x] Arrow
 - [ ] Fire
-- [ ] Poison
-- [ ] Piston-Walls
-- [ ] Slowing
-- [ ] Closing Wall???
+- [x] Slowing
 - [ ] Chest as bait
 - [ ] Riddles/levers/etc.
 - [ ] Pit
@@ -30,8 +24,6 @@ Other features:
 - [x] Multiple levels
 - [x] Spooking
 - [x] Bravery-stuff
-- [ ] PR
-- [ ] Upgrading your treasure chamber or something
 - [ ] snappable placing for traps
 - [ ] main menu
 - [x] buy menu
@@ -39,3 +31,14 @@ Other features:
 - [x] some kind hint for the next wave, maybe the enemies stand outside waiting
 - [ ] tutorial
 - [ ] polish
+
+
+Cut content:
+- [ ] PR
+- [ ] Upgrading your treasure chamber or something
+- [ ] Mummy
+- [ ] Animals?
+- [ ] Egyptian Gods?
+- [ ] Poison
+- [ ] Piston-Walls
+- [ ] Closing Wall???
