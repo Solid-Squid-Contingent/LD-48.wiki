@@ -28,7 +28,6 @@ Other features:
 - [x] Prevent placing blocking walls
 - [ ] Sound
 - [ ] Balancing
-- [ ] Saving?
 - [ ] Remaining Art
 - [x] Enemy Group Art
 - [x] Money (show prices, get money from enemies, different prices for different traps)
@@ -50,3 +49,4 @@ Cut content:
 - [ ] Riddles/levers/etc.
 - [ ] Pit
 - [ ] Chest as bait
+- [ ] Saving?
