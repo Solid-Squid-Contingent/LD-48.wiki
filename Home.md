@@ -32,7 +32,7 @@ Other features:
 - [ ] Saving?
 - [ ] Remaining Art
 - [ ] Enemy Group Art
-- [ ] Money (show prices, get money from enemies, different prices for different traps)
+- [x] Money (show prices, get money from enemies, different prices for different traps)
 
 
 Cut content:
