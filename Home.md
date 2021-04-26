@@ -3,18 +3,13 @@ Enemies
 - [x] Demolition 
 - [x] Tomb Raider
 - [ ] Sprinter
-- [ ] Cyborg
-- [ ] Birdpeople
 
 Traps
 - [x] Spike
-- [ ] Boulder
 - [x] Arrow
 - [x] Fire
 - [x] Slowing
 - [ ] Chest as bait
-- [ ] Riddles/levers/etc.
-- [ ] Pit
 - [x] Crocodile pit
 
 Other features:
@@ -49,3 +44,8 @@ Cut content:
 - [ ] Poison
 - [ ] Piston-Walls
 - [ ] Closing Wall???
+- [ ] Cyborg
+- [ ] Birdpeople
+- [ ] Boulder
+- [ ] Riddles/levers/etc.
+- [ ] Pit
