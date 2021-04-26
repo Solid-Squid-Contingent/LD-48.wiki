@@ -26,7 +26,7 @@ Other features:
 - [x] some kind hint for the next wave, maybe the enemies stand outside waiting
 - [ ] tutorial
 - [ ] polish
-- [ ] Prevent placing blocking walls
+- [x] Prevent placing blocking walls
 - [ ] Sound
 - [ ] Balancing
 - [ ] Saving?
