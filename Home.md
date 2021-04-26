@@ -31,6 +31,13 @@ Other features:
 - [x] some kind hint for the next wave, maybe the enemies stand outside waiting
 - [ ] tutorial
 - [ ] polish
+- [ ] Prevent placing blocking walls
+- [ ] Sound
+- [ ] Balancing
+- [ ] Saving?
+- [ ] Remaining Art
+- [ ] Enemy Group Art
+- [ ] Money (show prices, get money from enemies, different prices for different traps)
 
 
 Cut content:
