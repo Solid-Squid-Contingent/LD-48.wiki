@@ -33,7 +33,7 @@ Other features:
 - [ ] Remaining Art
 - [x] Enemy Group Art
 - [x] Money (show prices, get money from enemies, different prices for different traps)
-- [ ] Progression
+- [x] Progression
 
 
 Cut content:
