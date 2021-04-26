@@ -1,5 +1,5 @@
 Enemies
-- [ ] Tourist
+- [x] Tourist
 - [x] Demolition 
 - [x] Tomb Raider
 - [ ] Sprinter
@@ -9,7 +9,6 @@ Traps
 - [x] Arrow
 - [x] Fire
 - [x] Slowing
-- [ ] Chest as bait
 - [x] Crocodile pit
 
 Other features:
@@ -50,3 +49,4 @@ Cut content:
 - [ ] Boulder
 - [ ] Riddles/levers/etc.
 - [ ] Pit
+- [ ] Chest as bait
