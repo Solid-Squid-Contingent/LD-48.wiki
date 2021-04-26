@@ -24,15 +24,16 @@ Other features:
 - [x] buy menu
 - [x] camera pan
 - [x] some kind hint for the next wave, maybe the enemies stand outside waiting
-- [ ] tutorial
+- [x] tutorial
 - [ ] polish
 - [x] Prevent placing blocking walls
 - [ ] Sound
 - [ ] Balancing
 - [ ] Saving?
 - [ ] Remaining Art
-- [ ] Enemy Group Art
+- [x] Enemy Group Art
 - [x] Money (show prices, get money from enemies, different prices for different traps)
+- [ ] Progression
 
 
 Cut content:
